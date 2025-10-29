@@ -6,8 +6,15 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		7C8F86BD2EB2675B00C606DB /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 7C8F86BB2EB2675B00C606DB /* README.md */; };
+		7C8F86BE2EB2675B00C606DB /* README.en.md in Resources */ = {isa = PBXBuildFile; fileRef = 7C8F86BC2EB2675B00C606DB /* README.en.md */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		7C0FDF112D4979DB00A789FE /* ToDoCombine.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ToDoCombine.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7C8F86BB2EB2675B00C606DB /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		7C8F86BC2EB2675B00C606DB /* README.en.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.en.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -45,6 +52,8 @@
 		7C0FDF082D4979DB00A789FE = {
 			isa = PBXGroup;
 			children = (
+				7C8F86BB2EB2675B00C606DB /* README.md */,
+				7C8F86BC2EB2675B00C606DB /* README.en.md */,
 				7C0FDF132D4979DB00A789FE /* ToDoCombine */,
 				7C0FDF122D4979DB00A789FE /* Products */,
 			);
@@ -122,6 +131,8 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				7C8F86BD2EB2675B00C606DB /* README.md in Resources */,
+				7C8F86BE2EB2675B00C606DB /* README.en.md in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
